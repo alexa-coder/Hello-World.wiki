@@ -1,1 +1,1 @@
-Welcome to My Profile wiki!
+Welcome to the Hello World! wiki
